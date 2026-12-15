@@ -2671,6 +2671,75 @@ body.modal-open {
 	
 }
 
+@media only screen and (min-width:1200px) and (max-width:1299px)
+{		
+	.logo-text img {
+		width: 140px;
+	}
+	
+	.bottom-nav a {
+		font-size: 15px;
+	}	
+	
+    .top-section 
+	{
+        gap: 20px;
+    }
+
+	.bottom-nav {
+        gap: 17px;
+    }
+
+	.action-item {
+		font-size: 15px;
+	}
+
+	.ap-hero-heading {
+		font-size: 44px;
+	}
+	
+	.ap-hero-bg-img {
+		object-position: bottom;
+	}
+
+	.ap-hero-desc {
+		font-size: 18px;
+		margin-bottom: 30px;
+		max-width: 450px;
+	}
+
+	.ap-bs-card-title {
+		width: 94%;
+	}
+
+	.ap-bs-container {
+		padding: 0 25px;
+	}
+
+	.ap-gift-content {
+		max-width: 100%;
+	}
+
+	.ap-d-block {
+		display: inline-block;
+	}	
+
+	.ap-gift-title-main {
+		font-size: 35px;
+	}
+
+	.ap-gift-desc-sub,
+	.ap-gift-desc-small	
+	{
+		display: none;
+	}
+	
+	.ap-gift-title-sub {
+		white-space: pre-line;
+	}	
+	
+}
+
 @media only screen and (min-width:1300px) and (max-width:1499px)
 {
 	.ap-bs-container {
